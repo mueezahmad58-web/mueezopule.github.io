@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mueez Opule — Mechanical Engineering Student</title>
+  <title>Mueez Opule — Mechanical Engineering Portfolio</title>
+  <meta name="description" content="Mueez Opule — Mechanical Engineering student at NJIT (Albert Dorman Honors College), Formula SAE powertrain member, and ASE-certified automotive technician." />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -39,7 +40,7 @@
   <style>
     body {
       color: #0f172a;
-      background-color: #ffffff;
+      background-color: #f8fafc;
       -webkit-font-smoothing: antialiased;
     }
     ::selection {
@@ -60,11 +61,12 @@
     @media print {
       header, footer, .no-print { display: none !important; }
       .page-view { display: block !important; margin-bottom: 2rem; }
+      body { background-color: #ffffff; }
     }
   </style>
 </head>
 
-<body class="min-h-screen flex flex-col justify-between text-slate-900 bg-white">
+<body class="min-h-screen flex flex-col justify-between text-slate-900 bg-[#f8fafc]">
 
   <!-- Toast Notification -->
   <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-16 opacity-0 transition-all duration-200 pointer-events-none flex items-center gap-2 bg-slate-900 text-white px-4 py-2.5 rounded-lg text-xs font-mono shadow-sm">
@@ -126,15 +128,15 @@
           Mueez Opule
         </h1>
         <p class="text-sm sm:text-base font-mono text-slate-500 leading-relaxed">
-          Mechanical Engineering Student at NJIT (Albert Dorman Honors College, Junior by credits) · Minor in Electrical Engineering · ASE Certified · Blackwood / Newark, NJ
+          Mechanical Engineering Student at NJIT (Albert Dorman Honors College, Junior by credits) · Minor in Electrical Engineering · ASE Certified Technician · Blackwood / Newark, NJ
         </p>
         
         <div class="pt-2 space-y-4 text-base text-slate-600 leading-relaxed">
           <p>
-            I am a freshman by enrollment (junior standing by credits, graduating May 2030) studying Mechanical Engineering with an Electrical Engineering minor at the <span class="text-slate-900 font-medium">New Jersey Institute of Technology</span>. Prior to enrolling at NJIT, I earned an Associate Degree in Liberal Arts at <span class="text-slate-900 font-medium">Camden County College</span> in May 2026.
+            I am a freshman Mechanical Engineering major with junior credit standing in the Albert Dorman Honors College at the <span class="text-slate-900 font-medium">New Jersey Institute of Technology</span> (minor in Electrical/Computer Engineering, graduating May 2030). Prior to enrolling at NJIT, I earned an Associate Degree in Liberal Arts at <span class="text-slate-900 font-medium">Camden County College</span> in May 2026.
           </p>
           <p>
-            Outside of classes, I am a member of the <span class="text-slate-900 font-medium">NJIT Formula SAE</span> powertrain subteam, where I work on SolidWorks CAD models for the team's Yamaha R6 engine setup. I also hold multiple <span class="text-slate-900 font-medium">ASE Certifications</span> and have hands-on shop experience as an Automotive Service Technician at <span class="text-slate-900 font-medium">Glendora Auto Service</span> performing routine vehicle maintenance, brake services, and diagnostics.
+            Outside of classes, I am a member of the <span class="text-slate-900 font-medium">NJIT Formula SAE</span> powertrain subteam, where I work on SolidWorks CAD models for the team's 2008 Yamaha R6 engine setup. I am also an <span class="text-slate-900 font-medium">ASE Certified Technician</span> with hands-on shop experience at <span class="text-slate-900 font-medium">Glendora Auto Service</span> performing routine vehicle maintenance, brake services, and diagnostics.
           </p>
         </div>
       </div>
@@ -145,10 +147,10 @@
           <span>View Projects</span>
           <i data-lucide="arrow-right" class="w-4 h-4"></i>
         </button>
-        <button type="button" onclick="navigateTo('skills')" class="px-4 py-2 rounded-md border border-slate-200 hover:border-slate-300 bg-slate-50 hover:bg-slate-100 text-slate-800 text-sm font-medium transition-colors cursor-pointer">
+        <button type="button" onclick="navigateTo('skills')" class="px-4 py-2 rounded-md border border-slate-200 hover:border-slate-300 bg-white hover:bg-slate-50 text-slate-800 text-sm font-medium transition-colors cursor-pointer">
           Skills & Certifications
         </button>
-        <button type="button" onclick="copyText('mueezahmad58@gmail.com', 'Email copied')" class="px-3 py-2 rounded-md text-xs font-mono text-slate-500 hover:text-slate-900 hover:bg-slate-50 inline-flex items-center gap-1.5 transition-colors cursor-pointer">
+        <button type="button" onclick="copyText('mueezahmad58@gmail.com', 'Email copied')" class="px-3 py-2 rounded-md text-xs font-mono text-slate-500 hover:text-slate-900 hover:bg-white inline-flex items-center gap-1.5 transition-colors cursor-pointer">
           <i data-lucide="copy" class="w-3.5 h-3.5"></i>
           <span>mueezahmad58@gmail.com</span>
         </button>
@@ -159,7 +161,7 @@
         <h2 class="text-xs font-mono text-slate-400 uppercase tracking-wider">Education Summary</h2>
         
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div class="p-4 rounded-lg bg-slate-50 border border-slate-200 space-y-1.5">
+          <div class="p-4 rounded-lg bg-white border border-slate-200 space-y-1.5">
             <div class="flex items-center justify-between text-xs font-mono text-slate-500">
               <span>Newark, NJ</span>
               <span>May 2030</span>
@@ -171,7 +173,7 @@
             </p>
           </div>
 
-          <div class="p-4 rounded-lg bg-slate-50 border border-slate-200 space-y-1.5">
+          <div class="p-4 rounded-lg bg-white border border-slate-200 space-y-1.5">
             <div class="flex items-center justify-between text-xs font-mono text-slate-500">
               <span>Blackwood, NJ</span>
               <span>May 2026</span>
@@ -191,30 +193,30 @@
           <h2 class="text-xs font-mono text-slate-400 uppercase tracking-wider">Key Credentials</h2>
           <div class="flex flex-wrap gap-2">
             <span class="px-2.5 py-1 rounded-md bg-accent-subtle text-accent border border-accent-border text-xs font-mono font-medium">
+              NJIT Honors College
+            </span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 border border-slate-200 text-xs font-mono">
+              Junior by Credits
+            </span>
+            <span class="px-2.5 py-1 rounded-md bg-accent-subtle text-accent border border-accent-border text-xs font-mono font-medium">
               ASE Certified
             </span>
             <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 border border-slate-200 text-xs font-mono">
-              OSHA Certified
-            </span>
-            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 border border-slate-200 text-xs font-mono">
-              CPR Certified
-            </span>
-            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 border border-slate-200 text-xs font-mono">
-              BAA Levels 1, 2 & 3
+              Formula SAE Powertrain
             </span>
           </div>
         </div>
 
         <div class="space-y-3">
-          <h2 class="text-xs font-mono text-slate-400 uppercase tracking-wider">Current Focus (Fall 2026)</h2>
+          <h2 class="text-xs font-mono text-slate-400 uppercase tracking-wider">Recent Work</h2>
           <ul class="space-y-2 text-xs sm:text-sm text-slate-600">
             <li class="flex items-start gap-2">
               <span class="font-mono text-xs text-accent mt-0.5">→</span>
-              <span>SolidWorks oil catch can & ring-clamp chassis brackets for NJIT Formula SAE.</span>
+              <span>SolidWorks oil catch can & ring-clamp chassis bracket for NJIT Formula SAE.</span>
             </li>
             <li class="flex items-start gap-2">
               <span class="font-mono text-xs text-accent mt-0.5">→</span>
-              <span>Prototyping an Arduino-based autonomous RC car for FED 101.</span>
+              <span>Built a 100% 3D-printed mecanum-wheel RC vehicle with a 4-DOF servo robotic arm.</span>
             </li>
             <li class="flex items-start gap-2">
               <span class="font-mono text-xs text-accent mt-0.5">→</span>
@@ -242,25 +244,58 @@
         <button type="button" onclick="filterProjects('all')" id="filter-all" class="filter-btn px-3 py-1.5 rounded-md text-xs font-mono bg-accent text-white font-medium transition-colors cursor-pointer">
           All (4)
         </button>
-        <button type="button" onclick="filterProjects('cad')" id="filter-cad" class="filter-btn px-3 py-1.5 rounded-md text-xs font-mono bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors cursor-pointer">
+        <button type="button" onclick="filterProjects('cad')" id="filter-cad" class="filter-btn px-3 py-1.5 rounded-md text-xs font-mono bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition-colors cursor-pointer">
           Engineering & CAD
         </button>
-        <button type="button" onclick="filterProjects('auto')" id="filter-auto" class="filter-btn px-3 py-1.5 rounded-md text-xs font-mono bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors cursor-pointer">
+        <button type="button" onclick="filterProjects('auto')" id="filter-auto" class="filter-btn px-3 py-1.5 rounded-md text-xs font-mono bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition-colors cursor-pointer">
           Automotive
         </button>
-        <button type="button" onclick="filterProjects('leadership')" id="filter-leadership" class="filter-btn px-3 py-1.5 rounded-md text-xs font-mono bg-slate-100 text-slate-600 hover:bg-slate-200 transition-colors cursor-pointer">
+        <button type="button" onclick="filterProjects('leadership')" id="filter-leadership" class="filter-btn px-3 py-1.5 rounded-md text-xs font-mono bg-white border border-slate-200 text-slate-600 hover:bg-slate-100 transition-colors cursor-pointer">
           Leadership
         </button>
       </div>
 
       <div id="projects-list" class="space-y-4">
         
-        <!-- Project 1: Formula SAE -->
-        <article data-category="cad" onclick="openProjectModal('fsae')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectModal('fsae');}" class="project-card cursor-pointer p-5 rounded-lg border border-slate-200 hover:border-accent/50 bg-white hover:bg-slate-50/70 transition-all space-y-3 focus:outline-none focus:ring-2 focus:ring-accent/30">
+        <!-- Project 1: Mecanum-Wheel RC Vehicle & 4-DOF Robotic Arm -->
+        <article data-category="cad" onclick="openProjectModal('fed')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectModal('fed');}" class="project-card cursor-pointer p-5 rounded-lg border border-slate-200 hover:border-accent/50 bg-white transition-all space-y-3 focus:outline-none focus:ring-2 focus:ring-accent/30">
           <div class="flex flex-wrap items-start justify-between gap-2">
             <div>
               <h2 class="text-base font-semibold text-slate-900">
-                Formula SAE — Oil Catch Can & Sensor CAD
+                Mecanum-Wheel RC Vehicle & 4-DOF Robotic Arm
+              </h2>
+              <div class="text-xs font-mono text-slate-500 mt-0.5">Fundamentals of Engineering Design · NJIT</div>
+            </div>
+            <span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-mono">
+              Fall 2026
+            </span>
+          </div>
+
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Built a 9.5" × 5" omnidirectional RC vehicle with a 4-DOF servo robotic arm, ultrasonic distance sensor (HC-SR04), and color sensor, controlled via a Maker ESP32 microcontroller. Modeled completely in SolidWorks and 100% 3D printed.
+          </p>
+
+          <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs">
+            <div class="flex flex-wrap gap-1.5 font-mono text-slate-500">
+              <span class="px-2 py-0.5 bg-slate-100 rounded">SolidWorks</span>
+              <span class="px-2 py-0.5 bg-slate-100 rounded">100% 3D Printed</span>
+              <span class="px-2 py-0.5 bg-slate-100 rounded">Maker ESP32</span>
+              <span class="px-2 py-0.5 bg-accent-subtle text-accent rounded inline-flex items-center gap-1">
+                <i data-lucide="images" class="w-3 h-3"></i> CAD + Build Photos
+              </span>
+            </div>
+            <span class="text-accent font-medium inline-flex items-center gap-0.5">
+              Details <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+        </article>
+
+        <!-- Project 2: Formula SAE -->
+        <article data-category="cad" onclick="openProjectModal('fsae')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectModal('fsae');}" class="project-card cursor-pointer p-5 rounded-lg border border-slate-200 hover:border-accent/50 bg-white transition-all space-y-3 focus:outline-none focus:ring-2 focus:ring-accent/30">
+          <div class="flex flex-wrap items-start justify-between gap-2">
+            <div>
+              <h2 class="text-base font-semibold text-slate-900">
+                Formula SAE — Oil Catch Can & Mounting Bracket
               </h2>
               <div class="text-xs font-mono text-slate-500 mt-0.5">NJIT Powertrain Subteam</div>
             </div>
@@ -270,7 +305,7 @@
           </div>
 
           <p class="text-sm text-slate-600 leading-relaxed">
-            Designed an aluminum oil catch can and ring-clamp chassis mounting bracket in SolidWorks for the team's 2008 Yamaha R6 engine, adhering to FSAE 2026 rules and sizing requirements. Also modeled O2 sensor components and put together design matrices to compare and select parts.
+            Designed an aluminum oil catch can and chassis mounting bracket/ring clamp in SolidWorks for the NJIT Formula SAE team's 2008 Yamaha R6 engine, along with O2 sensor CAD and part selection design matrices.
           </p>
 
           <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs">
@@ -288,44 +323,14 @@
           </div>
         </article>
 
-        <!-- Project 2: FED 101 RC Car -->
-        <article data-category="cad" onclick="openProjectModal('fed')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectModal('fed');}" class="project-card cursor-pointer p-5 rounded-lg border border-slate-200 hover:border-accent/50 bg-white hover:bg-slate-50/70 transition-all space-y-3 focus:outline-none focus:ring-2 focus:ring-accent/30">
-          <div class="flex flex-wrap items-start justify-between gap-2">
-            <div>
-              <h2 class="text-base font-semibold text-slate-900">
-                FED 101 — Autonomous Mecanum-Wheel RC Car Prototype
-              </h2>
-              <div class="text-xs font-mono text-slate-500 mt-0.5">Fundamentals of Engineering Design · NJIT</div>
-            </div>
-            <span class="px-2 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200 text-xs font-mono">
-              In Progress · Fall 2026
-            </span>
-          </div>
-
-          <p class="text-sm text-slate-600 leading-relaxed">
-            Currently building an autonomous mecanum-wheel RC car prototype for Fundamentals of Engineering Design using 3D-printed and laser-cut chassis parts, an Arduino microcontroller, onboard sensors, and omnidirectional drive motors. Focused on wiring, mechanical fitment, and iterative testing.
-          </p>
-
-          <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs">
-            <div class="flex flex-wrap gap-1.5 font-mono text-slate-500">
-              <span class="px-2 py-0.5 bg-slate-100 rounded">Arduino</span>
-              <span class="px-2 py-0.5 bg-slate-100 rounded">Mecanum Drive</span>
-              <span class="px-2 py-0.5 bg-slate-100 rounded">3D Printing & Laser Cutting</span>
-            </div>
-            <span class="text-accent font-medium inline-flex items-center gap-0.5">
-              Details <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
-            </span>
-          </div>
-        </article>
-
         <!-- Project 3: Glendora Auto Service -->
-        <article data-category="auto" onclick="openProjectModal('auto')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectModal('auto');}" class="project-card cursor-pointer p-5 rounded-lg border border-slate-200 hover:border-accent/50 bg-white hover:bg-slate-50/70 transition-all space-y-3 focus:outline-none focus:ring-2 focus:ring-accent/30">
+        <article data-category="auto" onclick="openProjectModal('auto')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectModal('auto');}" class="project-card cursor-pointer p-5 rounded-lg border border-slate-200 hover:border-accent/50 bg-white transition-all space-y-3 focus:outline-none focus:ring-2 focus:ring-accent/30">
           <div class="flex flex-wrap items-start justify-between gap-2">
             <div>
               <h2 class="text-base font-semibold text-slate-900">
-                Glendora Auto Service — Automotive Maintenance & Diagnostics
+                Automotive Diagnostics & Light Repair
               </h2>
-              <div class="text-xs font-mono text-slate-500 mt-0.5">Bellmawr, NJ · ASE Certified Technician</div>
+              <div class="text-xs font-mono text-slate-500 mt-0.5">Glendora Auto Service · Bellmawr, NJ</div>
             </div>
             <span class="px-2 py-0.5 rounded bg-slate-100 text-slate-700 border border-slate-200 text-xs font-mono">
               2025–2026
@@ -333,7 +338,7 @@
           </div>
 
           <p class="text-sm text-slate-600 leading-relaxed">
-            Hands-on shop work performing routine vehicle maintenance and light repairs across customer cars—oil changes, brake pad/rotor services, tire rotations, tune-ups, multi-point inspections, and OBD-II fault diagnostics.
+            Hands-on shop work performing routine vehicle maintenance and light repair—oil changes, tire rotations, brake services, tune-ups, diagnostic tools, and multi-point vehicle inspections.
           </p>
 
           <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs">
@@ -349,11 +354,11 @@
         </article>
 
         <!-- Project 4: School Mural Project -->
-        <article data-category="leadership" onclick="openProjectModal('mural')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectModal('mural');}" class="project-card cursor-pointer p-5 rounded-lg border border-slate-200 hover:border-accent/50 bg-white hover:bg-slate-50/70 transition-all space-y-3 focus:outline-none focus:ring-2 focus:ring-accent/30">
+        <article data-category="leadership" onclick="openProjectModal('mural')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openProjectModal('mural');}" class="project-card cursor-pointer p-5 rounded-lg border border-slate-200 hover:border-accent/50 bg-white transition-all space-y-3 focus:outline-none focus:ring-2 focus:ring-accent/30">
           <div class="flex flex-wrap items-start justify-between gap-2">
             <div>
               <h2 class="text-base font-semibold text-slate-900">
-                School Mural Project — Interact Club Leadership
+                School Community Mural — Interact Club
               </h2>
               <div class="text-xs font-mono text-slate-500 mt-0.5">Camden County Technical Schools</div>
             </div>
@@ -363,12 +368,12 @@
           </div>
 
           <p class="text-sm text-slate-600 leading-relaxed">
-            Organized and led the painting of the first new mural at Camden County Technical Schools in over a decade through the Interact Club, coordinating student volunteers, planning layouts, and managing supplies.
+            Organized and led the painting of the first new school mural ("Follow the Path of a Warrior") in over a decade through the Interact Club, coordinating student volunteers, planning layouts, and managing supplies.
           </p>
 
           <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs">
             <div class="flex flex-wrap gap-1.5 font-mono text-slate-500">
-              <span class="px-2 py-0.5 bg-slate-100 rounded">Project Coordination</span>
+              <span class="px-2 py-0.5 bg-slate-100 rounded">Interact Club</span>
               <span class="px-2 py-0.5 bg-slate-100 rounded">Team Leadership</span>
               <span class="px-2 py-0.5 bg-accent-subtle text-accent rounded inline-flex items-center gap-1">
                 <i data-lucide="image" class="w-3 h-3"></i> Photo
@@ -390,114 +395,15 @@
         <div class="text-xs font-mono text-accent">03 / EXPERIENCE</div>
         <h1 class="text-3xl font-bold tracking-tight text-slate-900">Experience & Education</h1>
         <p class="text-sm text-slate-600">
-          Work history, technical subteams, student leadership roles, and academic background.
+          Academic background, work history, technical subteams, and student leadership roles.
         </p>
-      </div>
-
-      <!-- Work & Technical Experience -->
-      <div class="space-y-4">
-        <h2 class="text-xs font-mono text-slate-400 uppercase tracking-wider">Work & Technical Experience</h2>
-        
-        <div class="divide-y divide-slate-200 border-y border-slate-200">
-          
-          <div class="py-5 space-y-2">
-            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-              <div>
-                <h3 class="font-semibold text-slate-900 text-base">Formula SAE (NJIT) — Powertrain Subteam Member</h3>
-                <div class="text-xs font-mono text-slate-500">Newark, NJ</div>
-              </div>
-              <span class="text-xs font-mono text-slate-500">2026–Present</span>
-            </div>
-            <ul class="text-sm text-slate-600 space-y-1 list-disc list-inside leading-relaxed">
-              <li>Designed SolidWorks CAD models for the 2008 Yamaha R6 aluminum oil catch can, ring-clamp chassis bracket, and O2 sensor.</li>
-              <li>Assisted with powertrain component packaging and part-selection design matrices.</li>
-            </ul>
-          </div>
-
-          <div class="py-5 space-y-2">
-            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-              <div>
-                <h3 class="font-semibold text-slate-900 text-base">Glendora Auto Service — Automotive Service Technician</h3>
-                <div class="text-xs font-mono text-slate-500">Bellmawr, NJ</div>
-              </div>
-              <span class="text-xs font-mono text-slate-500">2025–2026</span>
-            </div>
-            <ul class="text-sm text-slate-600 space-y-1 list-disc list-inside leading-relaxed">
-              <li>Performed oil changes, tire rotations, brake services, tune-ups, and vehicle inspections across customer vehicles.</li>
-              <li>Used OBD-II diagnostic scan tools and maintained a clean, organized shop bay.</li>
-            </ul>
-          </div>
-
-          <div class="py-5 space-y-2">
-            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-              <div>
-                <h3 class="font-semibold text-slate-900 text-base">Five Below — Retail Associate</h3>
-                <div class="text-xs font-mono text-slate-500">Deptford, NJ</div>
-              </div>
-              <span class="text-xs font-mono text-slate-500">2024–2026</span>
-            </div>
-            <ul class="text-sm text-slate-600 space-y-1 list-disc list-inside leading-relaxed">
-              <li>Managed over 9 self-checkout stations simultaneously and assisted customers on the floor.</li>
-            </ul>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- Leadership & Activities -->
-      <div class="space-y-4">
-        <h2 class="text-xs font-mono text-slate-400 uppercase tracking-wider">Leadership & Activities</h2>
-        
-        <div class="divide-y divide-slate-200 border-y border-slate-200">
-          
-          <div class="py-5 space-y-2">
-            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-              <div>
-                <h3 class="font-semibold text-slate-900 text-base">SkillsUSA — Vice President</h3>
-                <div class="text-xs font-mono text-slate-500">Camden County Technical Schools</div>
-              </div>
-              <span class="text-xs font-mono text-slate-500">2025–2026</span>
-            </div>
-            <ul class="text-sm text-slate-600 space-y-1 list-disc list-inside leading-relaxed">
-              <li>Introduced SkillsUSA to 200+ new members and ran monthly chapter meetings.</li>
-            </ul>
-          </div>
-
-          <div class="py-5 space-y-2">
-            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-              <div>
-                <h3 class="font-semibold text-slate-900 text-base">Interact Club — Mural Project Lead</h3>
-                <div class="text-xs font-mono text-slate-500">Camden County Technical Schools</div>
-              </div>
-              <span class="text-xs font-mono text-slate-500">2025–2026</span>
-            </div>
-            <ul class="text-sm text-slate-600 space-y-1 list-disc list-inside leading-relaxed">
-              <li>Organized and led the painting of a new school mural—the first completed at the school in over ten years.</li>
-            </ul>
-          </div>
-
-          <div class="py-5 space-y-2">
-            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-              <div>
-                <h3 class="font-semibold text-slate-900 text-base">Model United Nations — Co-Secretary General & Director General</h3>
-                <div class="text-xs font-mono text-slate-500">Camden County Technical Schools</div>
-              </div>
-              <span class="text-xs font-mono text-slate-500">2023–2026</span>
-            </div>
-            <ul class="text-sm text-slate-600 space-y-1 list-disc list-inside leading-relaxed">
-              <li>Mentored incoming Co-Secretary Generals and helped organize and manage conferences for 200+ delegates.</li>
-              <li>Participated as a conference delegate collaborating on diplomatic policy resolutions.</li>
-            </ul>
-          </div>
-
-        </div>
       </div>
 
       <!-- Education -->
       <div class="space-y-4">
         <h2 class="text-xs font-mono text-slate-400 uppercase tracking-wider">Education</h2>
         
-        <div class="divide-y divide-slate-200 border-y border-slate-200">
+        <div class="divide-y divide-slate-200 border-y border-slate-200 bg-white px-5 rounded-lg border">
           
           <div class="py-5 space-y-1.5">
             <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
@@ -508,7 +414,7 @@
               <span class="text-xs font-mono text-slate-500">Expected May 2030</span>
             </div>
             <p class="text-sm text-slate-600">
-              B.S. in Mechanical Engineering, Minor in Electrical Engineering.
+              B.S. Mechanical Engineering, Minor in Electrical Engineering.
             </p>
           </div>
 
@@ -528,6 +434,83 @@
         </div>
       </div>
 
+      <!-- Work & Leadership Experience -->
+      <div class="space-y-4">
+        <h2 class="text-xs font-mono text-slate-400 uppercase tracking-wider">Work & Leadership Experience</h2>
+        
+        <div class="divide-y divide-slate-200 border-y border-slate-200 bg-white px-5 rounded-lg border">
+          
+          <div class="py-5 space-y-2">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <div>
+                <h3 class="font-semibold text-slate-900 text-base">Formula SAE — Powertrain Subteam</h3>
+                <div class="text-xs font-mono text-slate-500">New Jersey Institute of Technology · Newark, NJ</div>
+              </div>
+              <span class="text-xs font-mono text-slate-500">2026–Present</span>
+            </div>
+            <ul class="text-sm text-slate-600 space-y-1 list-disc list-inside leading-relaxed">
+              <li>Designed SolidWorks CAD models for the 2008 Yamaha R6 aluminum oil catch can, ring-clamp chassis bracket, and O2 sensor.</li>
+              <li>Assisted with powertrain component packaging and part-selection design matrices.</li>
+            </ul>
+          </div>
+
+          <div class="py-5 space-y-2">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <div>
+                <h3 class="font-semibold text-slate-900 text-base">Glendora Auto Service — Automotive Service Technician</h3>
+                <div class="text-xs font-mono text-slate-500">Bellmawr, NJ</div>
+              </div>
+              <span class="text-xs font-mono text-slate-500">2025–2026</span>
+            </div>
+            <ul class="text-sm text-slate-600 space-y-1 list-disc list-inside leading-relaxed">
+              <li>Performed oil changes, tire rotations, brake services, tune-ups, and vehicle inspections across customer vehicles.</li>
+              <li>Used diagnostic tools and shop equipment while maintaining a clean, organized work environment.</li>
+            </ul>
+          </div>
+
+          <div class="py-5 space-y-2">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <div>
+                <h3 class="font-semibold text-slate-900 text-base">Five Below — Retail Associate</h3>
+                <div class="text-xs font-mono text-slate-500">Deptford, NJ</div>
+              </div>
+              <span class="text-xs font-mono text-slate-500">2024–2026</span>
+            </div>
+            <ul class="text-sm text-slate-600 space-y-1 list-disc list-inside leading-relaxed">
+              <li>Maintained over 9 self-checkout stations simultaneously while assisting customers on the floor.</li>
+            </ul>
+          </div>
+
+          <div class="py-5 space-y-2">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <div>
+                <h3 class="font-semibold text-slate-900 text-base">Model United Nations — Co-Secretary General / Director General</h3>
+                <div class="text-xs font-mono text-slate-500">Camden County Technical Schools</div>
+              </div>
+              <span class="text-xs font-mono text-slate-500">2023–2026</span>
+            </div>
+            <ul class="text-sm text-slate-600 space-y-1 list-disc list-inside leading-relaxed">
+              <li>Mentored incoming Co-Secretary Generals and aided in conference preparation and management for over 200 delegates.</li>
+              <li>Collaborated in Model UN conferences working with delegates toward diplomatic solutions.</li>
+            </ul>
+          </div>
+
+          <div class="py-5 space-y-2">
+            <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <div>
+                <h3 class="font-semibold text-slate-900 text-base">SkillsUSA — Vice President</h3>
+                <div class="text-xs font-mono text-slate-500">Camden County Technical Schools</div>
+              </div>
+              <span class="text-xs font-mono text-slate-500">2025–2026</span>
+            </div>
+            <ul class="text-sm text-slate-600 space-y-1 list-disc list-inside leading-relaxed">
+              <li>Introduced SkillsUSA to 200+ new members and managed monthly chapter meetings.</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
     </section>
 
     <!-- ==================== 04 / SKILLS ==================== -->
@@ -537,12 +520,12 @@
         <div class="text-xs font-mono text-accent">04 / SKILLS</div>
         <h1 class="text-3xl font-bold tracking-tight text-slate-900">Skills & Certifications</h1>
         <p class="text-sm text-slate-600">
-          Industry automotive credentials, CAD and prototyping tools, shop capabilities, and leadership awards.
+          Industry automotive credentials, CAD and prototyping tools, shop capabilities, and awards.
         </p>
       </div>
 
       <!-- Highlighted ASE Banner -->
-      <div class="p-5 rounded-lg border border-accent-border bg-accent-subtle/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="p-5 rounded-lg border border-accent-border bg-accent-subtle/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div class="space-y-1">
           <div class="inline-flex items-center gap-1.5 text-xs font-mono text-accent font-semibold uppercase tracking-wider">
             <i data-lucide="award" class="w-4 h-4"></i>
@@ -554,15 +537,15 @@
           </p>
         </div>
         <span class="px-3 py-1.5 rounded-md bg-white border border-accent-border text-accent text-xs font-mono font-medium shrink-0 self-start sm:self-center">
-          Multiple ASE Certs
+          ASE Certified
         </span>
       </div>
 
-      <!-- 3 Practical Skill Categories -->
+      <!-- 3 Skill Categories -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
         
         <!-- Engineering & CAD -->
-        <div class="p-5 rounded-lg border border-slate-200 bg-slate-50/60 space-y-3">
+        <div class="p-5 rounded-lg border border-slate-200 bg-white space-y-3">
           <div class="flex items-center gap-2 text-slate-900 font-semibold text-sm">
             <i data-lucide="compass" class="w-4 h-4 text-accent"></i>
             <h2>Engineering & CAD</h2>
@@ -570,29 +553,29 @@
           <ul class="space-y-2 text-xs sm:text-sm text-slate-600">
             <li class="flex items-start gap-2">
               <span class="text-slate-400 font-mono">•</span>
-              <span>SolidWorks CAD Software (3D part modeling, assemblies, engineering drawings & brackets)</span>
+              <span>SolidWorks 3D modeling</span>
             </li>
             <li class="flex items-start gap-2">
               <span class="text-slate-400 font-mono">•</span>
-              <span>3D Printing & Rapid Prototyping</span>
+              <span>Assemblies & technical drafting</span>
             </li>
             <li class="flex items-start gap-2">
               <span class="text-slate-400 font-mono">•</span>
-              <span>Laser Cutting</span>
+              <span>3D printing / FDM prototyping</span>
             </li>
             <li class="flex items-start gap-2">
               <span class="text-slate-400 font-mono">•</span>
-              <span>Arduino & Sensor Integration</span>
+              <span>Maker ESP32 microcontroller</span>
             </li>
             <li class="flex items-start gap-2">
               <span class="text-slate-400 font-mono">•</span>
-              <span>Design Matrices & Technical Documentation</span>
+              <span>Sensor integration</span>
             </li>
           </ul>
         </div>
 
         <!-- Automotive & Shop -->
-        <div class="p-5 rounded-lg border border-slate-200 bg-slate-50/60 space-y-3">
+        <div class="p-5 rounded-lg border border-slate-200 bg-white space-y-3">
           <div class="flex items-center gap-2 text-slate-900 font-semibold text-sm">
             <i data-lucide="wrench" class="w-4 h-4 text-accent"></i>
             <h2>Automotive & Shop</h2>
@@ -600,29 +583,25 @@
           <ul class="space-y-2 text-xs sm:text-sm text-slate-600">
             <li class="flex items-start gap-2">
               <span class="text-slate-400 font-mono">•</span>
-              <span>ASE Certified Maintenance & Light Repair</span>
+              <span>OBD-II diagnostics</span>
             </li>
             <li class="flex items-start gap-2">
               <span class="text-slate-400 font-mono">•</span>
-              <span>Brake Pad/Rotor Service & Tire Rotations</span>
+              <span>Brake & tire service</span>
             </li>
             <li class="flex items-start gap-2">
               <span class="text-slate-400 font-mono">•</span>
-              <span>Vehicle Inspections, Oil Changes & Tune-Ups</span>
+              <span>Preventive maintenance</span>
             </li>
             <li class="flex items-start gap-2">
               <span class="text-slate-400 font-mono">•</span>
-              <span>OBD-II Diagnostic Scan Tools</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <span class="text-slate-400 font-mono">•</span>
-              <span>Shop Lift & Equipment Safety</span>
+              <span>Shop safety</span>
             </li>
           </ul>
         </div>
 
         <!-- Software & Communication -->
-        <div class="p-5 rounded-lg border border-slate-200 bg-slate-50/60 space-y-3">
+        <div class="p-5 rounded-lg border border-slate-200 bg-white space-y-3">
           <div class="flex items-center gap-2 text-slate-900 font-semibold text-sm">
             <i data-lucide="file-text" class="w-4 h-4 text-accent"></i>
             <h2>Software & Communication</h2>
@@ -630,23 +609,19 @@
           <ul class="space-y-2 text-xs sm:text-sm text-slate-600">
             <li class="flex items-start gap-2">
               <span class="text-slate-400 font-mono">•</span>
-              <span>Microsoft 365 (Word, Excel, PowerPoint)</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <span class="text-slate-400 font-mono">•</span>
-              <span>Copywriting & Technical Writing</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <span class="text-slate-400 font-mono">•</span>
-              <span>Public Speaking</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <span class="text-slate-400 font-mono">•</span>
-              <span>Team & Event Leadership</span>
+              <span>Microsoft 365</span>
             </li>
             <li class="flex items-start gap-2">
               <span class="text-slate-400 font-mono">•</span>
               <span>Bilingual</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-slate-400 font-mono">•</span>
+              <span>Copywriting</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-slate-400 font-mono">•</span>
+              <span>Leadership</span>
             </li>
           </ul>
         </div>
@@ -657,10 +632,10 @@
       <div class="space-y-4 pt-4 border-t border-slate-200">
         <h2 class="text-xs font-mono text-slate-400 uppercase tracking-wider">Certifications & Awards</h2>
         
-        <div class="divide-y divide-slate-200 border-y border-slate-200 text-sm">
+        <div class="divide-y divide-slate-200 border border-slate-200 bg-white px-5 rounded-lg text-sm">
           
           <div class="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-            <span class="font-semibold text-slate-900">ASE Certifications (Automotive Service Excellence)</span>
+            <span class="font-semibold text-slate-900">ASE Certifications</span>
             <span class="text-xs font-mono text-accent">Automotive Maintenance & Repair</span>
           </div>
 
@@ -680,18 +655,18 @@
           </div>
 
           <div class="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-            <span class="font-medium text-slate-900">Model UN: Honorable Mention, Best Delegate, 3rd Place Regionals</span>
+            <span class="font-medium text-slate-900">GSET Nominee (Top 10 States, Intro to Public Speaking)</span>
+            <span class="text-xs font-mono text-slate-500">Academic & Speaking Recognition</span>
+          </div>
+
+          <div class="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+            <span class="font-medium text-slate-900">Model UN — Honorable Mention & Best Delegate</span>
             <span class="text-xs font-mono text-slate-500">Conference Awards</span>
           </div>
 
           <div class="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-            <span class="font-medium text-slate-900">GSET Nominee (Top 10 States) & Intro to IT</span>
-            <span class="text-xs font-mono text-slate-500">Academic Recognition</span>
-          </div>
-
-          <div class="py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-            <span class="font-medium text-slate-900">Intro to Public Speaking</span>
-            <span class="text-xs font-mono text-slate-500">Communication Award</span>
+            <span class="font-medium text-slate-900">Regionals — 3rd Place, Intro to IT</span>
+            <span class="text-xs font-mono text-slate-500">Regional Competition</span>
           </div>
 
         </div>
@@ -714,7 +689,7 @@
         
         <!-- Left: Direct Contact Details -->
         <div class="md:col-span-5 space-y-4">
-          <div class="p-5 rounded-lg bg-slate-50 border border-slate-200 space-y-4">
+          <div class="p-5 rounded-lg bg-white border border-slate-200 space-y-4">
             
             <div>
               <div class="text-xs font-mono text-slate-400 uppercase tracking-wider">Email</div>
@@ -722,7 +697,7 @@
                 <a href="mailto:mueezahmad58@gmail.com" class="text-sm font-medium text-accent hover:underline break-all">
                   mueezahmad58@gmail.com
                 </a>
-                <button type="button" onclick="copyText('mueezahmad58@gmail.com', 'Email copied')" class="p-2 rounded-md hover:bg-slate-200 text-slate-500 transition-colors shrink-0 cursor-pointer" title="Copy email" aria-label="Copy email address">
+                <button type="button" onclick="copyText('mueezahmad58@gmail.com', 'Email copied')" class="p-2 rounded-md hover:bg-slate-100 text-slate-500 transition-colors shrink-0 cursor-pointer" title="Copy email" aria-label="Copy email address">
                   <i data-lucide="copy" class="w-3.5 h-3.5"></i>
                 </button>
               </div>
@@ -734,7 +709,7 @@
                 <a href="tel:8566172185" class="text-sm font-medium text-slate-800 hover:text-accent">
                   (856) 617-2185
                 </a>
-                <button type="button" onclick="copyText('(856) 617-2185', 'Phone number copied')" class="p-2 rounded-md hover:bg-slate-200 text-slate-500 transition-colors shrink-0 cursor-pointer" title="Copy phone" aria-label="Copy phone number">
+                <button type="button" onclick="copyText('(856) 617-2185', 'Phone number copied')" class="p-2 rounded-md hover:bg-slate-100 text-slate-500 transition-colors shrink-0 cursor-pointer" title="Copy phone" aria-label="Copy phone number">
                   <i data-lucide="copy" class="w-3.5 h-3.5"></i>
                 </button>
               </div>
@@ -743,7 +718,7 @@
             <div>
               <div class="text-xs font-mono text-slate-400 uppercase tracking-wider">Location</div>
               <div class="mt-1 text-sm text-slate-700">
-                Blackwood / Newark, NJ
+                Blackwood, NJ
               </div>
             </div>
 
@@ -797,7 +772,7 @@
   </main>
 
   <!-- Minimalist Footer -->
-  <footer class="border-t border-slate-200 py-6 bg-slate-50/50 text-xs text-slate-500 font-mono">
+  <footer class="border-t border-slate-200 py-6 bg-white text-xs text-slate-500 font-mono">
     <div class="max-w-3xl mx-auto px-5 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2">
       <div>Mueez Opule · Mechanical Engineering @ NJIT</div>
       <div class="flex items-center gap-3">
@@ -810,7 +785,7 @@
 
   <!-- Project Details Modal -->
   <div id="project-modal" onclick="if(event.target === this) closeProjectModal()" class="fixed inset-0 z-50 bg-slate-900/40 hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="bg-white rounded-lg border border-slate-200 max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 space-y-4 shadow-lg">
+    <div id="modal-panel" class="bg-white rounded-lg border border-slate-200 max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 space-y-4 shadow-lg">
       
       <div class="flex items-start justify-between gap-3 border-b border-slate-100 pb-3">
         <div>
@@ -822,13 +797,16 @@
         </button>
       </div>
 
-      <!-- Optional Visual Frame -->
+      <!-- Optional Single Visual Frame -->
       <figure id="modal-figure" class="hidden space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-2.5">
         <div id="modal-image-wrapper" class="w-full overflow-hidden rounded-md bg-slate-100 border border-slate-200/80 flex items-center justify-center">
           <img id="modal-image" src="" alt="" class="w-full block transition-transform duration-200" />
         </div>
         <figcaption id="modal-caption" class="text-xs font-mono text-slate-500 leading-relaxed px-0.5"></figcaption>
       </figure>
+
+      <!-- Optional 2x2 Photo Gallery Grid -->
+      <div id="modal-gallery" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
 
       <p id="modal-desc" class="text-sm text-slate-600 leading-relaxed">
         Description text.
@@ -892,11 +870,11 @@
     function filterProjects(category) {
       document.querySelectorAll('.filter-btn').forEach(btn => {
         btn.classList.remove('bg-accent', 'text-white', 'font-medium');
-        btn.classList.add('bg-slate-100', 'text-slate-600', 'hover:bg-slate-200');
+        btn.classList.add('bg-white', 'border', 'border-slate-200', 'text-slate-600', 'hover:bg-slate-100');
       });
       const activeBtn = document.getElementById('filter-' + category);
       if (activeBtn) {
-        activeBtn.classList.remove('bg-slate-100', 'text-slate-600', 'hover:bg-slate-200');
+        activeBtn.classList.remove('bg-white', 'border', 'border-slate-200', 'text-slate-600', 'hover:bg-slate-100');
         activeBtn.classList.add('bg-accent', 'text-white', 'font-medium');
       }
 
@@ -913,54 +891,92 @@
     const projectDetails = {
       fsae: {
         meta: 'NJIT FORMULA SAE · 2026–PRESENT',
-        title: 'Oil Catch Can & Sensor CAD',
+        title: 'Oil Catch Can & Mounting Bracket',
+        wide: false,
         image: {
           src: 'image_47e601.png',
-          alt: 'Clean SolidWorks CAD export of the aluminum oil catch can, top ports, vertical mounting bracket, and bolted collar strap',
-          caption: 'SolidWorks assembly export showing cylindrical catch can body, top ports, vertical mounting bracket, and bolted collar strap.',
+          alt: 'SolidWorks assembly render of the oil catch can, mounting bracket, and ring clamp',
+          caption: 'SolidWorks assembly render of the oil catch can, mounting bracket, and ring clamp.',
           wrapperClass: 'aspect-[4/5] max-h-80 bg-[#e8eaed]',
           imgClass: 'w-full h-full object-contain p-2',
           fallbackText: 'Oil+Catch+Can+CAD'
         },
         desc: 'Part of the NJIT Formula SAE powertrain subteam working on packaging components for the team’s 2008 Yamaha R6 engine.',
         points: [
-          'Modeled an aluminum oil catch can in SolidWorks sized to satisfy FSAE 2026 crankcase breather rules.',
-          'Designed the ring-clamp chassis mounting bracket for secure fitment and service access.',
-          'Created CAD models for O2 sensor components and put together design matrices to evaluate and select parts.'
+          'Designed an aluminum oil catch can in SolidWorks sized to satisfy FSAE 2026 crankcase breather rules.',
+          'Modeled the chassis mounting bracket and ring clamp for secure fitment and service access.',
+          'Created O2 sensor CAD models and put together part selection design matrices.'
         ]
       },
       fed: {
-        meta: 'FUNDAMENTALS OF ENGINEERING DESIGN · IN PROGRESS (FALL 2026)',
-        title: 'Autonomous Mecanum-Wheel RC Car Prototype',
-        desc: 'Ongoing freshman engineering design project focused on building an autonomous mecanum-wheel remote-controlled car prototype from scratch.',
+        meta: 'FUNDAMENTALS OF ENGINEERING DESIGN · FALL 2026',
+        title: 'Mecanum-Wheel RC Vehicle & 4-DOF Robotic Arm',
+        wide: true,
+        gallery: [
+          {
+            src: 'image_b31291.png',
+            alt: 'SolidWorks CAD assembly showing the 3D-printed chassis, mecanum wheels, ultrasonic sensor, and 4-DOF servo arm',
+            caption: 'SolidWorks CAD assembly showing the 3D-printed chassis, mecanum wheels, ultrasonic sensor, and 4-DOF servo arm.',
+            wrapperClass: 'aspect-[4/3] bg-[#e8eaed]',
+            imgClass: 'w-full h-full object-contain p-1',
+            fallbackText: 'RC+Car+CAD'
+          },
+          {
+            src: 'image_b31235.png',
+            alt: 'Front build view highlighting the stacked 3D-printed chassis decks, mecanum wheels, and mounted HC-SR04 ultrasonic sensor',
+            caption: 'Front build view highlighting the stacked 3D-printed chassis decks, mecanum wheels, and mounted HC-SR04 ultrasonic sensor.',
+            wrapperClass: 'aspect-[4/3] bg-slate-100',
+            imgClass: 'w-full h-full object-cover',
+            fallbackText: 'Front+Build+View'
+          },
+          {
+            src: 'image_b311f9.png',
+            alt: 'Top-side bench view of the assembled 3D-printed robotic arm, LiPo battery pack, and wiring harness',
+            caption: 'Top-side bench view of the assembled 3D-printed robotic arm, LiPo battery pack, and wiring harness.',
+            wrapperClass: 'aspect-[4/3] bg-slate-100',
+            imgClass: 'w-full h-full object-cover',
+            fallbackText: 'Robotic+Arm+Bench'
+          },
+          {
+            src: 'image_b311d4.png',
+            alt: 'Completed isometric bench prototype with full sensor and servo arm integration',
+            caption: 'Completed isometric bench prototype with full sensor and servo arm integration.',
+            wrapperClass: 'aspect-[4/3] bg-slate-100',
+            imgClass: 'w-full h-full object-cover',
+            fallbackText: 'Isometric+Prototype'
+          }
+        ],
+        desc: 'A 9.5" × 5" omnidirectional RC vehicle with a 4-DOF servo robotic arm, ultrasonic distance sensor (HC-SR04), and color sensor, controlled via a Maker ESP32 microcontroller. Modeled completely in SolidWorks and 100% 3D printed.',
         points: [
-          'Fabricating chassis and mounting components using 3D printing and laser cutting.',
-          'Wiring an Arduino microcontroller, onboard sensors, and four mecanum-wheel drive motors for omnidirectional movement.',
-          'Iterating on mechanical fitment, weight balance, and reliable autonomous control.'
+          'Modeled the entire 9.5" × 5" chassis, mecanum wheels, and 4-DOF robotic arm in SolidWorks.',
+          'Fabricated the entire chassis, body, mecanum wheels, and robotic arm using 3D printing (FDM).',
+          'Wired and integrated the Maker ESP32 microcontroller, HC-SR04 ultrasonic distance sensor, color sensor, servo arm, and LiPo power pack.'
         ]
       },
       auto: {
         meta: 'GLENDORA AUTO SERVICE · 2025–2026 · ASE CERTIFIED',
-        title: 'Automotive Maintenance & Diagnostics',
+        title: 'Automotive Diagnostics & Light Repair',
+        wide: false,
         desc: 'Worked as an ASE Certified Automotive Service Technician in Bellmawr, NJ performing routine maintenance and light repairs on customer vehicles.',
         points: [
-          'Completed oil and filter changes, tire rotations, brake pad/rotor replacements, and routine tune-ups.',
-          'Performed multi-point vehicle inspections and used OBD-II diagnostic scan tools to check trouble codes.',
-          'Operated shop lifts and equipment safely while keeping service bays clean and organized.'
+          'Completed oil changes, tire rotations, brake services, and routine tune-ups.',
+          'Performed multi-point vehicle inspections and used diagnostic tools to check faults.',
+          'Operated shop equipment safely while keeping service bays clean and organized.'
         ]
       },
       mural: {
         meta: 'INTERACT CLUB · 2025–2026',
-        title: 'School Mural Project',
+        title: 'School Community Mural — Interact Club',
+        wide: false,
         image: {
           src: '4533.jpg',
-          alt: 'Completed Follow the Path of a Warrior school mural painted at Camden County Technical Schools',
-          caption: 'Completed "Follow the Path of a Warrior" school mural at Camden County Technical Schools led through Interact Club.',
+          alt: 'Completed school mural Follow the Path of a Warrior led through the Interact Club',
+          caption: 'Completed school mural led through the Interact Club.',
           wrapperClass: 'aspect-[16/10] bg-slate-100',
           imgClass: 'w-full h-full object-cover object-[64%_center]',
           fallbackText: 'School+Mural+Project'
         },
-        desc: 'Led a service project through the Interact Club at Camden County Technical Schools to paint the first new school mural in over ten years.',
+        desc: 'Organized and led the painting of the first new school mural ("Follow the Path of a Warrior") at Camden County Technical Schools in over a decade through the Interact Club.',
         points: [
           'Proposed and organized the mural project through the school Interact Club.',
           'Coordinated student volunteers, planned wall layouts, and managed paint and supply logistics.',
@@ -973,6 +989,15 @@
       const data = projectDetails[key];
       if (!data) return;
 
+      const panel = document.getElementById('modal-panel');
+      if (data.wide) {
+        panel.classList.remove('max-w-lg');
+        panel.classList.add('max-w-2xl');
+      } else {
+        panel.classList.remove('max-w-2xl');
+        panel.classList.add('max-w-lg');
+      }
+
       document.getElementById('modal-meta').textContent = data.meta;
       document.getElementById('modal-title').textContent = data.title;
       document.getElementById('modal-desc').textContent = data.desc;
@@ -981,8 +1006,44 @@
       const wrapper = document.getElementById('modal-image-wrapper');
       const img = document.getElementById('modal-image');
       const caption = document.getElementById('modal-caption');
+      const gallery = document.getElementById('modal-gallery');
 
-      if (data.image) {
+      if (data.gallery && data.gallery.length > 0) {
+        img.removeAttribute('src');
+        figure.classList.add('hidden');
+        gallery.innerHTML = '';
+
+        data.gallery.forEach(item => {
+          const fig = document.createElement('figure');
+          fig.className = 'space-y-1.5 rounded-lg border border-slate-200 bg-slate-50 p-2';
+
+          const box = document.createElement('div');
+          box.className = `w-full overflow-hidden rounded-md border border-slate-200/80 flex items-center justify-center ${item.wrapperClass}`;
+
+          const gImg = document.createElement('img');
+          gImg.src = item.src;
+          gImg.alt = item.alt;
+          gImg.className = item.imgClass;
+          gImg.onerror = function () {
+            this.onerror = null;
+            this.src = `https://placehold.co/600x450/f1f5f9/475569?text=${item.fallbackText}`;
+          };
+
+          const cap = document.createElement('figcaption');
+          cap.className = 'text-[11px] font-mono text-slate-500 leading-snug px-0.5';
+          cap.textContent = item.caption;
+
+          box.appendChild(gImg);
+          fig.appendChild(box);
+          fig.appendChild(cap);
+          gallery.appendChild(fig);
+        });
+
+        gallery.classList.remove('hidden');
+      } else if (data.image) {
+        gallery.innerHTML = '';
+        gallery.classList.add('hidden');
+
         img.onerror = function () {
           this.onerror = null;
           this.src = `https://placehold.co/800x480/f1f5f9/475569?text=${data.image.fallbackText}`;
@@ -996,6 +1057,8 @@
       } else {
         img.removeAttribute('src');
         figure.classList.add('hidden');
+        gallery.innerHTML = '';
+        gallery.classList.add('hidden');
       }
 
       const list = document.getElementById('modal-points');
